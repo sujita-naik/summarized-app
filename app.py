@@ -1,6 +1,6 @@
 import streamlit as st
 from google import genai
-client = genai.Client(api_key="AIzaSyBtQK7t5e2pZ4SO4B8xiLoNQ9JwGSELwiI")
+client = genai.Client(api_key="")
 
 st.title("Sujita GPT")
 file = st.file_uploader("Upload a file", type=["txt", "pdf", "docx"])
@@ -24,4 +24,5 @@ if st.button("Generate"):
         st.snow()
     else:
         st.warning("Please enter a question!")
+
 
